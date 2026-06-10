@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&family=Open+Sans:wght@300;400;600;700&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>MiAu Petshop | Banho & Cia, Tosa Rápida, Pelo Macio</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-paw"></i></span>
+        <span class="logo-text"
+          >MiAu <span class="logo-destaque">PetShop</span></span
+        >
+      </div>
+      
+      <button class="menu-hamburger" id="menuHamburger">
+        <i class="fas fa-bars"></i>
+      </button>
+        
+      <nav id="navMenu">
+        <a href="#home">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-texto">
+          <div class="hero-badges">
+            <span class="badge"
+              ><i class="fa-solid fa-bath"></i> Banho & Cia</span
+            >
+            <span class="badge"
+              ><i class="fa-solid fa-scissors"></i> Tosa Rápida</span
+            >
+            <span class="badge"
+              ><i class="fa-solid fa-dog"></i> Pelo Macio</span
+            >
+          </div>
+          <h1>Seu pet limpo, cheiroso e feliz <span>em até 2 horas</span></h1>
+          <p>
+            Banho medicinal, tosa higiênica e finalização com perfume exclusivo.
+            Buscamos e entregamos em casa sem custo extra!
+          </p>
+          <button class="btn btn-principal" id="btnAgendar">
+            Agendar Agora
+          </button>
+        </div>
+        <div class="hero-imagem">
+          <img
+            src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500&auto=format"
+            alt="Cão feliz depois do banho"
+          />
+        </div>
+      </section>
+
+      <section id="servicos" class="servicos">
+        <h2>Nossos Serviços</h2>
+        <p class="section-subtitulo">Cuidados especiais que seu pet merece</p>
+        <div class="cards">
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-bath"></i></div>
+            <h3>Banho & Cia</h3>
+            <p>Hidratação profunda, escovação e perfume exclusivo</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-scissors"></i></div>
+            <h3>Tosa Rápida</h3>
+            <p>Atendimento ágil sem abrir mão da qualidade</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-hotel"></i></div>
+            <h3>Hotel para Pets</h3>
+            <p>Hospedagem aconchegante com monitoramento 24h</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+            <h3>Produtos Premium</h3>
+            <p>Rações, brinquedos e acessórios de qualidade</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="sobre">
+        <div class="sobre-container">
+          <div class="sobre-texto">
+            <h2>Uma história de <span>amor e cuidado</span></h2>
+            <p class="sobre-descricao">
+              O <strong>MiAu PetShop</strong> nasceu em 2020 com um propósito
+              simples: tratar cada pet como se fosse da família.
+            </p>
+            <p>
+              Tudo começou quando a fundadora, Janaína Ramos, percebeu a
+              dificuldade de encontrar um lugar que unisse
+              <strong>qualidade técnica</strong> e
+              <strong>amor genuíno</strong> pelos animais. Foi assim que decidiu
+              criar um espaço acolhedor, onde cachorros e gatos se sentissem
+              seguros e felizes.
+            </p>
+            <p>
+              Hoje, somos referência em banho e tosa na região, com uma equipe
+              apaixonada e treinada para oferecer o melhor cuidado. Nossa missão
+              é <strong>garantir bem-estar, saúde e alegria</strong> para seu
+              melhor amigo.
+            </p>
+
+            <button class="btn btn-principal btn-sobre" id="btnConhecer">
+              <i class="fas fa-heart"></i> Conhecer nossa equipe
+            </button>
+          </div>
+
+          <div class="sobre-imagem">
+            <img
+              src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=500&auto=format"
+              alt="Equipe do MiAu PetShop cuidando de um pet"
+            />
+            <div class="sobre-experiencia">
+              <span class="experiencia-numero">5+</span>
+              <span class="experiencia-texto">anos de<br />experiência</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="indicadores">
+          <div class="indicador-item">
+            <div class="indicador-numero" data-contador="2500">0</div>
+            <div class="indicador-label">
+              <i class="fas fa-paw"></i> Pets atendidos
+            </div>
+          </div>
+          <div class="indicador-item">
+            <div class="indicador-numero" data-contador="5">0</div>
+            <div class="indicador-label">
+              <i class="fas fa-star"></i> Anos de experiência
+            </div>
+          </div>
+          <div class="indicador-item">
+            <div class="indicador-numero" data-contador="98">0</div>
+            <div class="indicador-label">
+              <i class="fas fa-smile"></i> Clientes satisfeitos
+            </div>
+          </div>
+          <div class="indicador-item">
+            <div class="indicador-numero" data-contador="8">0</div>
+            <div class="indicador-label">
+              <i class="fas fa-user-md"></i> Profissionais
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="diferenciais" class="diferenciais">
+        <h2>Por que o <span>seu pet</span> vai amar a gente?</h2>
+        <div class="vantagens">
+          <div class="vantagem-item">
+            <span class="vantagem-icone"
+              ><i class="fa-solid fa-user-doctor"></i
+            ></span>
+            <p>Profissionais especializados em comportamento animal</p>
+          </div>
+          <div class="vantagem-item">
+            <span class="vantagem-icone"
+              ><i class="fa-solid fa-spray-can-sparkles"></i
+            ></span>
+            <p>Produtos hipoalergênicos e perfumes exclusivos</p>
+          </div>
+          <div class="vantagem-item">
+            <span class="vantagem-icone"
+              ><i class="fa-solid fa-truck-fast"></i
+            ></span>
+            <p>Busca e entrega em casa sem custo extra</p>
+          </div>
+          <div class="vantagem-item">
+            <span class="vantagem-icone"
+              ><i class="fa-solid fa-piggy-bank"></i
+            ></span>
+            <p>Pacotes mensais com desconto de até 20%</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="contato">
+        <div class="contato-wrapper">
+      <h2>Fale Conosco</h2>
+      <p class="section-subtitulo">
+        Agende seu horário e ganhe um brinde especial
+      </p>
+
+      <form id="formContato" class="contato-form">
+        <div class="form-group">
+          <input
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Seu nome completo"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Seu e-mail"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <input
+            type="tel"
+            id="telefone"
+            name="telefone"
+            placeholder="WhatsApp (com DDD)"
+          />
+        </div>
+
+        <div class="form-group">
+          <select id="servico" name="servico">
+            <option value="">Selecione o serviço desejado</option>
+            <option value="banho">Banho & Cia</option>
+            <option value="tosa">Tosa Rápida</option>
+            <option value="ambos">Banho + Tosa (Pelo Macio)</option>
+            <option value="hotel">Hotel para Pets</option>
+            <option value="produtos">Produtos Premium</option>
+            <option value="consulta">Consulta Veterinária</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <select id="preferencia" name="preferencia">
+            <option value="">Preferência de contato</option>
+            <option value="whatsapp">WhatsApp</option>
+            <option value="email">E-mail</option>
+            <option value="telefone">Telefone</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <textarea
+            id="mensagem"
+            name="mensagem"
+            rows="4"
+            placeholder="Mensagem ou observações (ex: raça do pet, necessidades especiais)"
+          ></textarea>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="newsletter" name="newsletter" />
+            <span>Quero receber ofertas e novidades por e-mail</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-secundario">
+          Enviar mensagem
+        </button>
+
+        <div id="formFeedback" class="form-feedback"></div>
+      </form>
+    </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-coluna">
+          <h3><i class="fa-solid fa-paw"></i> MiAu PetShop</h3>
+          <p>Cuidando do seu melhor amigo com amor e dedicação desde 2020.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i> Instagram</a
+            >
+            <a href="#" aria-label="Facebook"
+              ><i class="fab fa-facebook"></i> Facebook</a
+            >
+            <a href="#" aria-label="WhatsApp"
+              ><i class="fab fa-whatsapp"></i> WhatsApp</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-coluna">
+          <h3><i class="fa-solid fa-phone"></i> Contato</h3>
+          <p>
+            <i class="fa-solid fa-map-pin"></i> Rua das Flores, 123 - Centro
+          </p>
+          <p>
+            <i class="fa-solid fa-mobile-screen-button"></i> (48) 99999-1111
+          </p>
+          <p><i class="fa-solid fa-at"></i> contato@miaupetshop.com.br</p>
+          <p>
+            <i class="fa-regular fa-clock"></i> Seg-Sáb: 9h às 19h | Dom: 10h às
+            14h
+          </p>
+        </div>
+
+        <div class="footer-coluna">
+          <h3><i class="fa-solid fa-credit-card"></i> Formas de Pagamento</h3>
+          <p><i class="fa-solid fa-credit-card"></i> Cartão (Débito/Crédito)</p>
+          <p>
+            <i class="fa-regular fa-money-bill-1"></i> PIX - Dinheiro (10% off)
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 MiAu PetShop - Todos os direitos reservados</p>
+        <p>
+          <a href="#">Política de Privacidade</a> |
+          <a href="#">Termos de Uso</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
